@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Monoprix Studio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Police Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header class="header">
+
+    <div class="logo">
+
+        <span class="logo-red">MONOPRIX</span>
+
+        <span> STUDIO</span>
+
+    </div>
+
+    <div class="header-right">
+
+        <button id="exportPDF">
+
+            Exporter en PDF
+
+        </button>
+
+    </div>
+
+</header>
+
+
+<div class="app">
+
+    <!-- =========================
+         SIDEBAR
+    ========================== -->
+
+    <aside class="sidebar">
+
+        <h2>Paramètres</h2>
+
+        <!-- MODELE -->
+
+        <div class="section">
+
+            <h3>MODÈLE</h3>
+
+            <select id="modele">
+
+                <option value="horaires">
+
+                    Horaires exceptionnels
+
+                </option>
+
+            </select>
+
+        </div>
+
+        <!-- DATE -->
+
+        <div class="section">
+
+            <h3>DATE</h3>
+
+            <input
+                type="date"
+                id="dateInput">
+
+        </div>
+
+        <!-- STATUT -->
+
+        <div class="section">
+
+            <h3>STATUT</h3>
+
+            <label class="radio">
+
+                <input
+                    type="radio"
+                    id="ouvert"
+                    name="statut"
+                    checked>
+
+                Ouvert
+
+            </label>
+
+            <label class="radio">
+
+                <input
+                    type="radio"
+                    id="ferme"
+                    name="statut">
+
+                Fermé
+
+            </label>
+
+        </div>
+
+        <!-- HORAIRES -->
+
+        <div class="section">
+
+            <h3>HORAIRES</h3>
+
+            <label>
+
+                Ouverture
+
+            </label>
+
+            <input
+                type="time"
+                id="ouvertureInput"
+                value="09:00">
+
+            <label>
+
+                Fermeture
+
+            </label>
+
+            <input
+                type="time"
+                id="fermetureInput"
+                value="19:00">
+
+        </div>
+                <!-- ACTIONS -->
+
+        <div class="section">
+
+            <button id="resetBtn">
+
+                Réinitialiser
+
+            </button>
+
+        </div>
+
+    </aside>
+
+
+
+
+
+    <!-- =========================
+         ESPACE DE TRAVAIL
+    ========================== -->
+
+    <main class="workspace">
+
+        <div class="workspace-header">
+
+            <h2>
+
+                Prévisualisation
+
+            </h2>
+
+        </div>
+
+
+
+        <div class="preview">
+
+            <div class="page" id="pagePDF">
+
+                <!-- Icône -->
+
+                <img
+                    src="assets/clock.png"
+                    class="icon"
+                    alt="Horloge">
+
+
+
+                <!-- Titre -->
+
+                <h1 id="titreAffiche">
+
+                    HORAIRES<br>
+                    EXCEPTIONNELS
+
+                </h1>
+
+
+
+                <!-- Trait -->
+
+                <div class="separator"></div>
+
+
+
+                <!-- Date -->
+
+                <h2 id="dateAffiche">
+
+                    Mardi 14 juillet 2026
+
+                </h2>
+
+
+
+                <!-- Statut -->
+
+                <h2 id="statutAffiche">
+
+                    OUVERT
+
+                </h2>
+
+
+
+                <!-- Horaires -->
+
+                <h2 id="horaireAffiche">
+
+                    09h00 - 19h00
+
+                </h2>
+
+
+
+                <!-- Logo -->
+
+                <img
+                    src="assets/logo-monoprix.png"
+                    class="logoMonoprix"
+                    alt="Logo Monoprix">
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+
+<!-- Librairie PDF -->
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
